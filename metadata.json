@@ -1,0 +1,6 @@
+{
+  "name": "Scholarly",
+  "description": "Student Academic Companion — Previous-year question papers, structured practice, mock exams, performance analytics, and rule-based improvement planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
